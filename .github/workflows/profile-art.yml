@@ -8,7 +8,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/update_activity.py'
+      - 'scripts/recent_work.py'
       - 'tests/test_activity.py'
+      - 'tests/test_recent_work.py'
       - '.github/workflows/profile-art.yml'
 
 permissions:
@@ -31,19 +33,21 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.14'
-      - name: Test the calendar parser
+      - name: Test the calendar and recent work
         run: python -m unittest discover -s tests -v
       - name: Fetch the public calendar and draw the SVG
         run: python scripts/update_activity.py
+      - name: Show recent changes in public projects
+        run: python -m scripts.recent_work
       - name: Save changed activity files
         shell: bash
         run: |
-          git add data/activity.json assets/activity.svg
+          git add data/activity.json assets/activity.svg README.md
           if git diff --cached --quiet; then
             echo 'The activity files are already current.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update contribution calendar'
+          git commit -m 'Refresh the profile calendar and recent work'
           git push origin HEAD:main
