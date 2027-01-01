@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://codebyabdulaziz.github.io/"><strong>Website ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="#projects"><strong>Projects ↓</strong></a>
+  <a href="#selected-projects"><strong>Projects ↓</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/CodeByAbdulaziz?tab=repositories"><strong>All repositories ↗</strong></a>
   &nbsp; · &nbsp;
@@ -14,67 +14,68 @@
   <a href="https://stackoverflow.com/users/33210160/abdulaziz?tab=profile"><strong>Stack Overflow ↗</strong></a>
 </p>
 
-I'm Abdulaziz, based in Saudi Arabia. I enjoy working with data and building useful software.
-I use Python and SQL to explore data, make dashboards, and build small tools.
-I'm learning more about machine learning and connected devices through my projects.
+I'm Abdulaziz, based in Saudi Arabia. I use Python and SQL to check data, build dashboards and explore how people spend. I also build small web tools and work with connected devices.
 
-### `~/activity $ git log`
+**Try it online** &nbsp; [Qarenha](https://codebyabdulaziz.github.io/qarenha/) · [PDF Tools](https://codebyabdulaziz.github.io/pdf-tools.html) · [Saudi retail findings](https://github.com/CodeByAbdulaziz/saudi-retailpulse/blob/main/reports/findings.md)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/CodeByAbdulaziz/CodeByAbdulaziz/main/assets/activity.svg" width="100%" alt="My real GitHub contribution calendar. The date and activity totals are shown in the image." />
-</p>
+### Recent work
 
-<p align="center"><sub>From my public GitHub profile calendar. Updated daily with GitHub Actions.</sub></p>
+<!-- recent-work:start -->
+
+<table>
+  <tr><th>Date</th><th>Project</th><th>Change</th></tr>
+  <tr><td>01 Jan 2027</td><td>Portfolio</td><td><a href="https://github.com/CodeByAbdulaziz/codebyabdulaziz.github.io/commit/1a1337224715ea7d4be84d257f25d48855356e0a">Update the Qarenha project page with verified prices and budget tools</a></td></tr>
+  <tr><td>01 Jan 2027</td><td>CSV Check</td><td><a href="https://github.com/CodeByAbdulaziz/csv-check/commit/4985d2db39156f0c7f3bb2e53ff8cf52a03a9b26">Report missing required columns in CSV exports</a></td></tr>
+  <tr><td>30 Dec 2026</td><td>Qarenha</td><td><a href="https://github.com/CodeByAbdulaziz/qarenha/commit/28a66a58a6dc20e1544377c397b0f828a1eb5f69">Add basket budget and verified deal filters, fix list reloads and price errors</a></td></tr>
+</table>
+
+<!-- recent-work:end -->
 
 <a id="projects"></a>
 
-### `~/projects $ ls`
+### Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 / Saudi RetailPulse</h3>
-      <a href="https://github.com/CodeByAbdulaziz/saudi-retailpulse"><img src="https://raw.githubusercontent.com/CodeByAbdulaziz/saudi-retailpulse/main/reports/figures/dashboard.jpg" width="100%" alt="Saudi RetailPulse dashboard with point-of-sale spending in SAR" /></a>
-      <p>Explore Saudi point-of-sale data in SAR. View trends, cities, and sectors in a dashboard.</p>
-      <p>Includes SQL queries, data checks, and monthly forecast tests.</p>
-      <p><code>Python</code> <code>SQL</code> <code>Streamlit</code></p>
-      <a href="https://github.com/CodeByAbdulaziz/saudi-retailpulse"><strong>View code ↗</strong></a>
+      <h3>Saudi RetailPulse</h3>
+      <a href="https://github.com/CodeByAbdulaziz/saudi-retailpulse"><img src="https://raw.githubusercontent.com/CodeByAbdulaziz/saudi-retailpulse/main/reports/figures/dashboard.jpg" width="100%" alt="Saudi point-of-sale spending dashboard" /></a>
+      <p>I checked 379 months of Saudi payment data and tested three forecasts. The seasonal baseline had a 5.7% weighted error over the final 12 months.</p>
+      <p><a href="https://github.com/CodeByAbdulaziz/saudi-retailpulse/blob/main/notebooks/01_retail_analysis.ipynb">Analysis notebook</a> · <a href="https://github.com/CodeByAbdulaziz/saudi-retailpulse/tree/main/sql">SQL queries</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 / Smart Energy Monitor</h3>
-      <a href="https://github.com/CodeByAbdulaziz/smart-energy-monitor"><img src="https://raw.githubusercontent.com/CodeByAbdulaziz/smart-energy-monitor/main/docs/dashboard.png" width="100%" alt="Smart Energy Monitor with energy readings and usage history" /></a>
-      <p>Track energy readings and usage in a web dashboard.</p>
-      <p>Connect an ESP32 through MQTT, or try demo mode without hardware.</p>
-      <p><code>ESP32</code> <code>FastAPI</code> <code>React</code></p>
-      <a href="https://github.com/CodeByAbdulaziz/smart-energy-monitor"><strong>View code ↗</strong></a>
+      <h3>Smart Energy Monitor</h3>
+      <a href="https://github.com/CodeByAbdulaziz/smart-energy-monitor"><img src="https://raw.githubusercontent.com/CodeByAbdulaziz/smart-energy-monitor/main/docs/dashboard.png" width="100%" alt="Power readings and energy history" /></a>
+      <p>Follow power use over time. Connect an ESP32 over MQTT or use the demo readings to try the dashboard without hardware.</p>
+      <p><a href="https://github.com/CodeByAbdulaziz/smart-energy-monitor">Run the demo</a> · <a href="https://github.com/CodeByAbdulaziz/smart-energy-monitor/blob/main/docs/architecture.md">How it works</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 / CSV Check</h3>
-      <p>A small Python tool to find missing cells, repeated rows, and column problems in CSV files.</p>
-      <p>No extra packages. Includes a JSON report, tests, and sample Saudi sales data.</p>
-      <p><code>Python</code> <code>CLI</code> <code>Data checks</code></p>
-      <a href="https://github.com/CodeByAbdulaziz/csv-check"><strong>View code ↗</strong></a>
+      <h3>CSV Check</h3>
+      <p>Catch missing columns and repeated order IDs before importing a spreadsheet. The sample file has the same order ID on rows 2 and 4.</p>
+      <p><a href="https://github.com/CodeByAbdulaziz/csv-check/releases/latest">Download</a> · <a href="https://github.com/CodeByAbdulaziz/csv-check/blob/main/examples/orders.csv">Sample orders</a> · <a href="https://github.com/CodeByAbdulaziz/csv-check">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 / My Website</h3>
-      <p>A place for my projects and the tools I build.</p>
-      <p>Improve your tech with me.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-      <a href="https://codebyabdulaziz.github.io/"><strong>Visit website ↗</strong></a>
+      <h3>Qarenha · قارنها</h3>
+      <p>Search in Arabic and plan a shopping list in SAR. Selected eXtra prices link to the store and show the last check time.</p>
+      <p><a href="https://codebyabdulaziz.github.io/qarenha/#catalog">Browse products</a> · <a href="https://github.com/CodeByAbdulaziz/qarenha">Code</a></p>
     </td>
   </tr>
 </table>
 
-### `~/tools $ cat stack.txt`
+**Also on my GitHub** &nbsp; [Arabic Receipt OCR](https://github.com/CodeByAbdulaziz/arabic-receipt-ocr) extracts items and totals from receipts. [Try the text sample](https://github.com/CodeByAbdulaziz/arabic-receipt-ocr/blob/main/examples/sample_receipt.txt) without setting up the OCR engine.
 
-**Data:** `Python` `SQL` `pandas` `scikit-learn` `Streamlit`
+### Open source picks
 
-**Apps & devices:** `FastAPI` `React` `PostgreSQL` `ESP32` `MQTT` `Docker`
+- [Pandera](https://github.com/unionai-oss/pandera) checks column types and rules before you run an analysis.
+- [DataComPy](https://github.com/capitalone/datacompy) compares two tables and shows which rows changed.
+- [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) helps split Arabic text into words and analyze their forms.
 
-**Learning:** better data checks, clear charts, machine learning, and reliable APIs.
+[Developer tools and learning](https://github.com/stars/CodeByAbdulaziz/lists/developer-tools-and-learning) · A few of my GitHub stars for Python, Windows and web development.
 
----
+### GitHub activity
 
-<p align="center"><code>Build. Learn. Improve.</code></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CodeByAbdulaziz/CodeByAbdulaziz/main/assets/activity.svg" width="100%" alt="GitHub contribution calendar for CodeByAbdulaziz" />
+</p>
